@@ -91,3 +91,9 @@ This allows users to drill down and explore specific segments easily.
 
 ---
 
+## 💡 Future Improvements
+
+- Add customer segmentation analysis  
+- Include profit and cost metrics  
+- Implement forecasting models  
+- Enhance UI with more drill-through pages  
