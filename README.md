@@ -98,4 +98,7 @@ This allows users to drill down and explore specific segments easily.
 - Implement forecasting models  
 - Enhance UI with more drill-through pages  
 
+---
+
+## 📸 Dashboard Preview
 <img width="1307" height="724" alt="Screenshot 2026-04-26 183530" src="https://github.com/user-attachments/assets/82fe6adb-486e-4af1-aa59-9c7f87a8f19c" />
